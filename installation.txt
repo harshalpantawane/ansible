@@ -58,8 +58,8 @@ ansible-playbook -i inventory playbook.yml
 1. Display all servers from inventory.
 ansible-inventory -i inventory --list
 
-2.Check all servers are reachable.
+2.Display server groups.
+ansible-inventory -i inventory --graph
+
+3.Check all servers are reachable.
 ansible all -i inventory -m ping
-
-
-
