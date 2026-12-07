@@ -45,4 +45,21 @@ less file/foldername
 ansible-inventory --list           ## localhost or webserver(domain name) is group pf ips 
 
 cmd:
-  ifconfige                 # check info                                       
+  ifconfige                 # check info         
+########################################
+# to Run playbook file cmd is 
+
+ansible-playbook playbook.yml
+
+# execute playbook with inventory file.
+ansible-playbook -i inventory playbook.yml
+
+#########################################
+1. Display all servers from inventory.
+ansible-inventory -i inventory --list
+
+2.Check all servers are reachable.
+ansible all -i inventory -m ping
+
+
+
